@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Music Generator App",
+			"type": "shell",
+			"command": "/Users/brijeshkumar03/Downloads/AIProject/SongGeneration/songAudio/.venv/bin/python -m streamlit run app_simple.py",
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
